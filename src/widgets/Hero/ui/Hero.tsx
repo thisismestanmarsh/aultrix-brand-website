@@ -8,8 +8,33 @@ import { ChevronRight } from 'lucide-react';
 
 export const Hero = () => {
   return (
-    <section className="hero">
-      <div className="container">
+    <section id="hero" className="hero">
+      {/* Grid Background */}
+      <div style={{
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        right: 0,
+        bottom: 0,
+        backgroundSize: '40px 40px',
+        backgroundImage: 'linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px)',
+        zIndex: 0,
+        pointerEvents: 'none'
+      }} />
+      
+      {/* Bottom fade for seamless blending */}
+      <div style={{
+        position: 'absolute',
+        bottom: 0,
+        left: 0,
+        right: 0,
+        height: '250px',
+        background: 'linear-gradient(to top, #000000, transparent)',
+        zIndex: 0,
+        pointerEvents: 'none'
+      }} />
+
+      <div className="container" style={{ position: 'relative', zIndex: 1 }}>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -28,35 +53,30 @@ export const Hero = () => {
             marginBottom: '2rem',
             border: '1px solid rgba(59, 130, 246, 0.2)'
           }}>
-            Next-Gen SaaS Platform
+            Operations Intelligence Platform
           </span>
           <h1 className="hero-title">
-            The Future of <br />
-            <span className="hero-gradient">Enterprise Logistics</span>
+            Your operation <span className="hero-gradient">scaled.</span><br />
+            Your tools <span style={{ textDecoration: 'underline', textDecorationColor: '#f0a500', textUnderlineOffset: '6px' }}>didn't.</span><br />
+            That gap is costing you.
           </h1>
           <p className="hero-subtitle">
-            Streamline your fleet, manage ticketing, and automate driver workflows with Aultrix. 
-            The most powerful delivery management system for modern brands.
+            From warehouse picking efficiency to vehicle dispatch, milk run planning to onboarding workflows — Aultrix gives operations teams the visibility, automation, and metrics to recover margin and move faster.
           </p>
           
-          <div className="hero-actions">
-            <a href="#contact" className="w-full md-w-auto" style={{ textDecoration: 'none' }}>
-              <Button size="lg" className="w-full">
-                Get Started
-              </Button>
-            </a>
-            <a href="#solutions" className="w-full md-w-auto" style={{ textDecoration: 'none' }}>
+          <div className="hero-actions" style={{ maxWidth: '280px', margin: '0 auto' }}>
+            <a href="#modules" style={{ textDecoration: 'none', width: '100%', display: 'block' }}>
               <Button 
                 variant="secondary" 
                 size="md" 
-                className="w-full"
                 style={{ 
-                  border: '1px solid #ffffff',
-                  background: 'transparent',
-                  color: '#ffffff'
+                  border: '1px solid rgba(255,255,255,0.3)',
+                  background: 'rgba(255,255,255,0.05)',
+                  color: '#ffffff',
+                  width: '100%'
                 }}
               >
-                View Solutions
+                See the platform
               </Button>
             </a>
           </div>
