@@ -22,7 +22,7 @@ export const Navbar = () => {
 
         <div className="flex items-center" style={{ gap: '1rem' }}>
           <Button variant="secondary" size="sm" style={{ display: 'none' }} className="md-block">Sign In</Button>
-          <a href="#contact" style={{ textDecoration: 'none' }}>
+          <a href="#cta" style={{ textDecoration: 'none' }}>
             <Button variant="primary" size="sm" style={{ background: '#1a6fff', color: '#ffffff', border: 'none' }}>Book Ops Audit</Button>
           </a>
         </div>

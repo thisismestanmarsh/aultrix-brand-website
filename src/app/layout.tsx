@@ -11,6 +11,10 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: 'Aultrix | Premium SaaS for Vehicle Delivery Management',
   description: 'Enterprise-grade logistics, vehicle tracking, ticketing, and driver management platform.',
+  icons: {
+    icon: '/favicon.svg',
+    shortcut: '/favicon.svg',
+  },
 };
 
 export default function RootLayout({
